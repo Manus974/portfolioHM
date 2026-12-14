@@ -29,3 +29,4 @@ Les couleurs des particules sont dans `main.js` (recherchez `rgba(111, 155, 209`
 - **Hébergeur** : `mentions-legales.html` indique GitHub Pages. Si le site est hébergé ailleurs,
   remplacez le nom, l'adresse et le téléphone de l'hébergeur.
 - **CV** : remplacez `assets/img/CV.pdf` en gardant le même nom.
+# portfolioHM
