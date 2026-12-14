@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact – Marius Hadoux</title>
+    <meta name="description" content="Contacter Marius Hadoux pour une proposition de stage ou une question.">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+    <canvas id="particules"></canvas>
+
+    <header class="header">
+        <div class="container">
+            <a class="logo verre" href="index.html">Marius Hadoux</a>
+            <nav class="nav">
+                <ul class="verre">
+                    <li><a href="index.html">Accueil</a></li>
+                    <li><a href="qui-suis-je.html">Qui suis-je</a></li>
+                    <li><a href="stages.html">Stages</a></li>
+                    <li><a href="mes-projets.html">Mes projets</a></li>
+                    <li><a href="contact.html" class="actif">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <p class="sous-titre">Me contacter</p>
+        <h1>Prenons contact !</h1>
+        <p class="intro">Une opportunité de stage à proposer, une question ou simplement échanger sur le réseau et les systèmes ? N’hésitez pas à me laisser un message via ce formulaire.</p>
+
+        <div class="section grille-2">
+            <form id="formulaire" class="carte verre">
+                <div>
+                    <label for="nom">Nom complet</label>
+                    <input id="nom" name="nom" type="text" placeholder="Votre nom" required>
+                </div>
+                <div>
+                    <label for="email">Adresse e-mail</label>
+                    <input id="email" name="email" type="email" placeholder="votre.email@exemple.com" required>
+                </div>
+                <div>
+                    <label for="objet">Objet (facultatif)</label>
+                    <input id="objet" name="objet" type="text" placeholder="Proposition de stage, question…">
+                </div>
+                <div>
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" rows="6" placeholder="Bonjour Marius, …" required></textarea>
+                </div>
+                <button class="btn btn-rose" type="submit">Envoyer le message</button>
+                <p id="message-envoi" class="message-envoi"></p>
+            </form>
+
+            <div class="pile">
+                <section class="carte verre">
+                    <h2>Informations</h2>
+                    <dl class="infos">
+                        <dt>Statut</dt><dd>Étudiant en BTS SIO</dd>
+                        <dt>Recherche</dt><dd>Stage dès mai 2027</dd>
+                        <dt>Lieu</dt><dd>La Réunion</dd>
+                    </dl>
+                </section>
+
+                <section class="carte verre">
+                    <h2>E-mail</h2>
+                    <p><a href="mailto:contactportfoliohm@gmail.com">contactportfoliohm@gmail.com</a></p>
+                    <div class="boutons">
+                        <button id="copier" class="btn" type="button">Copier l'adresse</button>
+                    </div>
+                </section>
+
+                <section class="carte verre">
+                    <h2>Réseaux</h2>
+                    <!-- Quand tu auras tes liens : <li><a href="https://...">LinkedIn</a></li> -->
+                    <ul class="liste">
+                        <li>LinkedIn : bientôt</li>
+                        <li>GitHub : bientôt</li>
+                    </ul>
+                </section>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Marius Hadoux – Portfolio personnel</p>
+            <a href="mentions-legales.html">Mentions légales</a>
+        </div>
+    </footer>
+
+    <script src="assets/js/main.js"></script>
+</body>
+</html>
